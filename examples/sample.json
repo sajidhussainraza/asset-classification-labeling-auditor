@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "Customer database",
+    "classification": "confidential",
+    "contains_sensitive_data": true,
+    "owner": "Data Lead",
+    "review_due_in_days": 90
+  },
+  {
+    "asset": "Shared drive exports",
+    "classification": null,
+    "contains_sensitive_data": true,
+    "owner": "",
+    "review_due_in_days": -30
+  },
+  {
+    "asset": "Public website content",
+    "classification": "public",
+    "contains_sensitive_data": false,
+    "owner": "Marketing",
+    "review_due_in_days": 200
+  },
+  {
+    "asset": "Payroll spreadsheet",
+    "classification": "internal",
+    "contains_sensitive_data": true,
+    "owner": "HR",
+    "review_due_in_days": 60
+  }
+]
