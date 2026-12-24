@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="asset-classification-labeling-auditor"
+version="1.0.0"
+description="Find unlabeled and under-classified information assets"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["asset-classification", "grc", "data-protection", "iso27001", "governance", "python"]
+
+[project.scripts]
+asset-classification-labeling-auditor="asset_classification_labeling_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
